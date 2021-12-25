@@ -65,6 +65,9 @@ app.layout = html.Div(children=[
                 id='pie-plot',
             ),
         ]),
+
+
+
         html.Div(children=[
             # fig.show(),
             html.Img(src='data:image/png;base64,{}'.format(test_base64),style={'height':'35%','width':'35%'}),
