@@ -16,7 +16,7 @@ def create_navbar():
                 ],
             ),
         ],
-        brand="Home",
+        brand="Nandi Toyota",
         brand_href="/",
         sticky="top",
         color="dark",  # Change this to change color of the navbar e.g. "primary", "secondary" etc.

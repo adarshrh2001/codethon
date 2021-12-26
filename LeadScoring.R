@@ -141,7 +141,7 @@ CrossTable(Actual,Predicted)
    print(e)
 
    var <- as.table(e)
-    write.csv(var, "confusion.csv", row.names = FALSE, col.names = FALSE)
+    write.csv(var, "confusion.csv", row.names = TRUE, col.names = TRUE)
 #   Accuracy=round(((e$table[1,1]+e$table[2,2])/(e$table[1,1]+e$table[1,2]+e$table[2,1]+e$table[2,2]))*100,2)
 #   cat("--------------------------------------")
 #   cat("\n")
